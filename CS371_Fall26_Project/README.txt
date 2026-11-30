@@ -119,6 +119,6 @@ KNOWN LIMITATIONS / BUGS
 - If either active player disconnects, the server stops the game and must be restarted before another match can begin.
 - Paddle movement is applied in fixed increments of 5 pixels for each movement message received. Therefore, the effective paddle speed depends on how frequently the client sends movement updates.
 - The synchronization counter is exchanged between the client and server, but it is not currently used for a separate resynchronization process. The server's game state is authoritative and is sent to the clients.
-- Player registration and authentication have not been implemented. (5 pts bonus)
+- Player registration and authentication have not been implemented.
 - Client-server messages are not encrypted.
 
